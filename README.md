@@ -22,12 +22,62 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
+```
+<html>
+    <head>
+        <title>
+            Smiley
+        </title>
+        <style>
+            body
+            {
+                text-align: center;
+                background-color: antiquewhite;
+            }
+            canvas
+            {
+                border-style: solid;
+                border-width: 3px;
+                border-color: black;
+            }
+        </style>
+    </head>
+    <body align="center">
+        <canvas id="sm" width="600" height="600">
+            <script>
+                var c= document.getElementById("sm");
+                var ct= c.getContext('2d');
+                ct.beginPath();
+                ct.arc(300,300,150,0,2*Math.PI);
+                ct.fillStyle="yellow";
+                ct.fill();
+                ct.beginPath();
+                ct.arc(230,250,20,0,2*Math.PI);
+                ct.fillStyle="black";
+                ct.fill();
+                ct.beginPath();
+                ct.arc(370,250,20,0,2*Math.PI);
+                ct.fillStyle="black";
+                ct.fill();
+                ct.beginPath();
+                ct.arc(300,350,50,0,Math.PI);
+                ct.fillStyle="red";
+                ct.fill();
+                ct.font="6px";
+                ct.fillStyle="black";
+                ct.fillText("Roshinii Madhubala S",270,500);
+                ct.fillText("26007010",280,530)
+            </script>
+        </canvas>
+    </body>
+</html>
 
+```
 
 
 ## OUTPUT
 
-
+![alt text](image.png)
 
 ## RESULT
 Thus the program for creating Smiley using HTML5 Canvas graphics is successfully executed.
